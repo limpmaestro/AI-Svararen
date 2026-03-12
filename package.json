@@ -1,0 +1,16 @@
+{
+  "name": "receptionisten",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.26.0",
+    "@fastify/websocket": "^8.3.0",
+    "@fastify/formbody": "^7.4.0",
+    "dotenv": "^16.4.0",
+    "ws": "^8.16.0",
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
